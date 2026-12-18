@@ -1,0 +1,36 @@
+ACME CONSULTING
+INFORMATION SECURITY AND PRIVACY POLICY
+
+Purpose and Scope
+This policy applies to employees, contractors and systems handling client, employee and customer information.
+
+Access Control
+We use role-based access control and individual accounts for all systems. Privileged access requires approval.
+User accounts are reviewed quarterly and removed promptly after resignation.
+Multi-factor authentication is required for remote access and administrative accounts.
+
+Data Protection
+Personal information is collected only for stated business purposes and with appropriate consent.
+Individuals may request access, correction or deletion of their information.
+We retain customer records for seven years and securely delete records after retention periods expire.
+Information is classified and encrypted in transit and at rest.
+
+Incident Management
+Suspected data breaches must be reported to the security team immediately.
+The incident response team investigates and contains incidents and preserves evidence.
+Our service aims to report reportable incidents to CERT-In within six hours.
+
+Security Operations
+Security logs are retained for at least 180 days and synchronized with a network time source.
+Systems are monitored for unusual activity. Critical vulnerabilities are remediated promptly.
+Backups are created daily and tested quarterly.
+
+Third Parties
+Suppliers must sign confidentiality agreements and meet security requirements before receiving information.
+We assess critical suppliers periodically.
+
+Business Continuity
+We maintain redundancy and documented recovery procedures for essential services.
+
+Review
+This policy is reviewed annually and after significant changes.

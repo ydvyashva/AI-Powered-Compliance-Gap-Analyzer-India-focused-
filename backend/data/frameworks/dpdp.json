@@ -1,0 +1,53 @@
+{
+  "framework": "India DPDP Act 2023",
+  "controls": [
+    {
+      "id": "DPDP-1",
+      "theme": "Notice and consent",
+      "title": "Notice and consent",
+      "requirement": "Before or during collection, provide clear notice of the data, purposes and rights, and obtain valid consent."
+    },
+    {
+      "id": "DPDP-2",
+      "theme": "Purpose limitation",
+      "title": "Purpose limitation",
+      "requirement": "Use personal data only for the purposes described to the person and supported by consent or a permitted exception."
+    },
+    {
+      "id": "DPDP-3",
+      "theme": "Data principal rights",
+      "title": "Data principal rights",
+      "requirement": "Provide a practical process for access, correction, completion, update, erasure and consent-withdrawal requests."
+    },
+    {
+      "id": "DPDP-4",
+      "theme": "Breach notification",
+      "title": "Breach notification",
+      "requirement": "Promptly identify, contain and report personal data breaches to affected individuals and the Data Protection Board as required."
+    },
+    {
+      "id": "DPDP-5",
+      "theme": "Children's data",
+      "title": "Children's data",
+      "requirement": "Apply additional safeguards for children's personal data and verify age or guardian consent where required."
+    },
+    {
+      "id": "DPDP-6",
+      "theme": "Retention and erasure",
+      "title": "Retention and erasure",
+      "requirement": "Retain personal data only while needed for the stated purpose and delete or anonymize it when that purpose ends."
+    },
+    {
+      "id": "DPDP-7",
+      "theme": "Fiduciary duties",
+      "title": "Fiduciary duties",
+      "requirement": "Maintain appropriate security safeguards, reasonable processes and accountability for handling personal data."
+    },
+    {
+      "id": "DPDP-8",
+      "theme": "Cross-border transfer",
+      "title": "Cross-border transfer",
+      "requirement": "Restrict transfers to countries permitted by the Central Government and maintain contractual and security safeguards."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "framework": "RBI IT/Cyber Security Basics",
+  "controls": [
+    {
+      "id": "RBI-1",
+      "theme": "Governance",
+      "title": "Governance",
+      "requirement": "Set clear board or senior-management accountability for technology and cyber security risk."
+    },
+    {
+      "id": "RBI-2",
+      "theme": "Risk assessment",
+      "title": "Risk assessment",
+      "requirement": "Identify, classify and periodically reassess cyber risks to systems and sensitive information."
+    },
+    {
+      "id": "RBI-3",
+      "theme": "Access control",
+      "title": "Access control",
+      "requirement": "Use role-based access, strong authentication and regular review of privileged access."
+    },
+    {
+      "id": "RBI-4",
+      "theme": "Vulnerability management",
+      "title": "Vulnerability management",
+      "requirement": "Scan regularly, patch promptly and track closure of critical technology vulnerabilities."
+    },
+    {
+      "id": "RBI-5",
+      "theme": "Incident response",
+      "title": "Incident response",
+      "requirement": "Operate documented incident detection, escalation, reporting and recovery procedures."
+    },
+    {
+      "id": "RBI-6",
+      "theme": "Logging and monitoring",
+      "title": "Logging and monitoring",
+      "requirement": "Centralize logs, monitor unusual activity and protect monitoring records."
+    },
+    {
+      "id": "RBI-7",
+      "theme": "Third-party risk",
+      "title": "Third-party risk",
+      "requirement": "Assess and monitor critical technology vendors, including access, continuity and incident responsibilities."
+    },
+    {
+      "id": "RBI-8",
+      "theme": "Cyber resilience",
+      "title": "Cyber resilience",
+      "requirement": "Maintain tested backups and recovery plans for essential regulated activities."
+    }
+  ]
+}

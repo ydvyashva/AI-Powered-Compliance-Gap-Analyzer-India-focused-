@@ -1,0 +1,47 @@
+{
+  "framework": "CERT-In Directions 2022",
+  "controls": [
+    {
+      "id": "CERT-1",
+      "theme": "Incident reporting",
+      "title": "Incident reporting",
+      "requirement": "Report reportable cyber incidents to CERT-In within six hours of becoming aware, with complete available details."
+    },
+    {
+      "id": "CERT-2",
+      "theme": "Log retention",
+      "title": "Log retention",
+      "requirement": "Synchronize and retain specified system, network and security logs securely for at least 180 days."
+    },
+    {
+      "id": "CERT-3",
+      "theme": "NTP synchronization",
+      "title": "NTP synchronization",
+      "requirement": "Synchronize the clocks of systems and network devices to approved NTP or IST time sources."
+    },
+    {
+      "id": "CERT-4",
+      "theme": "Incident response",
+      "title": "Incident response",
+      "requirement": "Maintain a process to detect, triage, preserve evidence, contain and recover from cyber incidents."
+    },
+    {
+      "id": "CERT-5",
+      "theme": "Contact details",
+      "title": "Contact details",
+      "requirement": "Maintain accurate technical and security contact details and a responsible escalation route."
+    },
+    {
+      "id": "CERT-6",
+      "theme": "Service provider accountability",
+      "title": "Service provider accountability",
+      "requirement": "Ensure managed service providers and administrators follow reporting and evidence requirements."
+    },
+    {
+      "id": "CERT-7",
+      "theme": "Secure storage",
+      "title": "Secure storage",
+      "requirement": "Protect retained logs and incident evidence against unauthorized change or deletion."
+    }
+  ]
+}
